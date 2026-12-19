@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>My daily routine</title>
+<meta name="claude:search" content="A guided writing pathway for English learners writing a paragraph about their daily routine. Students read a model, plan activities and times, practise the grammar, write sentence by sentence, then check and copy their paragraph. A sky scene moves from sunrise to night as they go through five steps. Also: writing scaffold, process writing worksheet, present simple activity.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#10163a);--ink:light-dark(#17204a,#eef1ff);--soft:light-dark(#eaf5fd,#1c2557);--line:light-dark(#8592b8,#6d7bb5);--mute:light-dark(#4c567c,#b9c2e8);--act:light-dark(#1f3fae,#a9c4ff);--on:light-dark(#fff,#10163a);--sun:light-dark(#ffd65a,#6b5310);--good:light-dark(#0b6b4f,#7fe3bf);--bad:light-dark(#b3261e,#ffb1a6)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Rubik,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p{margin:0}h1,h2,h3{font-weight:600;line-height:1.1}h2{font-size:30px;outline:0}h3{font-size:19px;line-height:1.3}
+button,input,textarea{font:inherit;color:inherit}
+button{min-height:44px;border-radius:12px;border:1.5px solid var(--line);background:transparent;padding:8px 16px;cursor:pointer}
+:focus-visible{outline:3px solid var(--act);outline-offset:2px}
+input,textarea{background:var(--bg);border:1.5px solid var(--line);border-radius:12px;padding:9px 12px;min-height:44px;width:100%}
+.main{background:var(--act);color:var(--on);border-color:var(--act);font-weight:500}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+#sky{position:relative;height:300px;overflow:hidden;background:linear-gradient(var(--a),var(--b));color:#17204a}
+#sky[data-s="0"]{--a:#ffb38a;--b:#ffe7bd}#sky[data-s="1"]{--a:#8ed3fb;--b:#dff4ff}#sky[data-s="2"]{--a:#4db5f3;--b:#bfe8ff}#sky[data-s="3"]{--a:#ff9b62;--b:#ffd894}#sky[data-s="4"]{--a:#131c52;--b:#4455a8}
+#sky[data-s="4"] .top{color:#fff}
+.top{position:relative;z-index:2;max-width:900px;margin:auto;padding:22px 20px 0}
+h1{font-size:clamp(32px,7vw,46px)}
+#orb{position:absolute;width:64px;height:64px;border-radius:50%;background:#fff3b0;box-shadow:0 0 0 14px #fff3b055;transform:translate(-50%,0);transition:left .7s,top .7s}
+#sky[data-s="4"] #orb{background:#f4f1dc;box-shadow:inset -14px -6px 0 #cfcdbd}
+#sky svg{position:absolute;inset:auto 0 0;width:100%;height:170px}
+#stars{opacity:0}#sky[data-s="4"] #stars{opacity:1}
+nav{position:absolute;z-index:2;inset:auto 0 12px;max-width:900px;margin:auto;display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+nav button{border:0;padding:0;display:grid;justify-items:center;gap:4px;font-size:14px;font-weight:500;color:#fff}
+nav i{width:34px;height:34px;border-radius:50%;background:#fff;color:#17204a;display:grid;place-items:center;font-style:normal;font-weight:600}
+nav button[aria-current] i{background:#ffd65a;box-shadow:0 0 0 4px #fff}nav .ok i{background:#bff0dc}
+nav button:focus-visible{outline-color:#fff}
+</style>
+<header id="sky" data-s="0"><div class="top"><h1>My daily routine</h1><p>Write your paragraph in five small steps.</p></div>
+<div id="orb"></div>
+<svg viewBox="0 0 900 170" preserveAspectRatio="none" aria-hidden="true">
+<g id="stars" fill="#fff"><circle cx="90" cy="18" r="2"/><circle cx="260" cy="36" r="2"/><circle cx="420" cy="10" r="2"/><circle cx="590" cy="30" r="2"/></g>
+<path d="M0 78Q130 20 270 66T560 52T900 70V170H0z" fill="#6f8fb0"/><path d="M0 96Q200 52 420 92T900 84V170H0z" fill="#3f6590"/><path d="M0 112Q240 88 480 108T900 102V170H0z" fill="#24407a"/>
+<path d="M0 119Q225 111 450 115T900 112" fill="none" stroke="#f4d79a" stroke-width="7"/></svg>
+<nav id="nav" aria-label="Steps"></nav></header>
+<style>
+main{max-width:900px;margin:auto;padding:28px 20px 40px;display:grid;gap:20px}
+main>*{max-width:100%}.lead{max-width:62ch;margin-top:8px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.chip[aria-pressed=true]{background:var(--act);color:var(--on);border-color:var(--act)}
+.box{background:var(--soft);border-radius:18px;padding:18px;display:grid;gap:12px}
+.model{font-size:19px;line-height:1.8}.model mark{background:none;color:inherit;border-radius:5px;padding:2px 0}
+.model[data-h=t] .t,.model[data-h=f] .f,.model[data-h=v] .v{background:var(--sun);font-weight:500}
+.part{display:grid;grid-template-columns:84px 1fr;gap:12px;padding:8px 0}.part b{font-weight:600}
+.plan{display:grid;grid-template-columns:132px 1fr auto;gap:10px;align-items:center}
+.item{display:grid;gap:6px}.item label{font-weight:500}.item textarea{resize:vertical;min-height:64px;display:block}
+.hint{font-size:15px;color:var(--mute)}.bad{color:var(--bad);font-size:15px}.good{color:var(--good)}
+.q button.r{border:2px solid var(--good);color:var(--good);font-weight:500}.q button.w{border:2px solid var(--bad);color:var(--bad)}
+.bank{position:sticky;bottom:0;background:var(--bg);padding:10px 0;border-top:1.5px solid var(--line);display:flex;gap:8px;overflow-x:auto;z-index:3}.bank button{flex:none;background:var(--soft)}
+.para{font-size:19px;line-height:1.7;overflow-wrap:anywhere}
+.fix{display:grid;grid-template-columns:1fr auto;gap:12px;align-items:center}
+.tick{display:flex;gap:12px;align-items:center;min-height:44px}.tick input{width:24px;height:24px;min-height:0;flex:none;accent-color:var(--act)}
+.foot{display:flex;justify-content:space-between;gap:10px;padding-top:6px}
+@media(min-width:720px){.item.act{grid-template-columns:200px 1fr;gap:6px 16px}.item.act>:nth-child(n+2){grid-column:2}}
+</style>
+<main id="app"></main>
+<script>{
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const GOAL=60,KEY='daily-routine-v1';
+const names=['Read','Plan','Practise','Write','Check'];
+const ideas=[['get up','06:00'],['pray','05:00'],['have breakfast','06:30'],['go to university','07:30'],['have classes','08:00'],['meet my friends','12:00'],['have lunch','13:30'],['take a nap','14:30'],['study','16:30'],['do sport','17:30'],['help my family','18:30'],['have dinner','20:00'],['use my phone','21:00'],['go to bed','22:30']];
+const qs=[
+['I ___ up at six o’clock.',['get','gets','getting'],0,'With “I”, use the simple verb: I get, I go, I have.'],
+['Which sentence is correct?',['I drink usually coffee.','I usually drink coffee.'],1,'Put always, usually, often, sometimes and never before the verb.'],
+['Which sentence is correct?',['I am always tired after class.','I always am tired after class.'],0,'With “am”, the word comes after: I am always, I am never.'],
+['I go to university ___ eight o’clock.',['in','on','at'],2,'Use “at” with a clock time: at eight o’clock, at 7:30.'],
+['I study ___ the evening.',['at','in','on'],1,'Say in the morning, in the afternoon, in the evening. But say at night.'],
+['I have breakfast. ___, I go to university.',['Then','Because','But'],0,'“Then” shows the next action. You can also use “After that”.']];
+const bank=['First,','Then','After that,','At','In the morning,','In the afternoon,','In the evening,','Finally,','always','usually','often','sometimes','never'];
+const ticks=['My first sentence tells the reader about my day.','My actions are in the correct time order.','I used the present simple (I get, I go, I have).','I checked my spelling.','I read my paragraph aloud and it sounds clear.'];
+const blank=()=>({step:0,h:'t',acts:[],n:1,text:{},quiz:{},ticks:{},name:''});
+let st=blank(),last='s-open';
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
+const mins=t=>{const[a,b]=(t||'12:00').split(':').map(Number);return(a<4?a+24:a)*60+b};
+const sorted=()=>[...st.acts].sort((a,b)=>mins(a.t)-mins(b.t));
+const clock=t=>{if(!t)return'';const[a,b]=t.split(':');return(a%12||12)+':'+b+(a<12?' a.m.':' p.m.')};
+const parts=()=>[['open','Opening sentence'],...sorted().map(a=>[a.id,a.name,a.t]),['end','Ending sentence']];
+const para=()=>parts().map(p=>(st.text[p[0]]||'').trim()).filter(Boolean).join(' ');
+const count=s=>(s.match(/[A-Za-z0-9’':.]*[A-Za-z0-9]/g)||[]).length;
+const verbS='goes|gets|has|does|wakes|eats|drinks|studies|plays|watches|sleeps|takes|helps|meets|reads|works|prays|finishes|starts|comes|uses|cooks|leaves';
+const base='go|get|have|do|wake|eat|drink|study|play|watch|sleep|take|help|meet|read|work|pray|finish|start|come|use|cook|leave';
+const past='went|got|had|did|woke|ate|drank|studied|played|watched|slept|took|helped|met|worked|prayed|finished|started|came|used|cooked|left';
+const A='(?:(?:always|usually|often|sometimes|never|also|then) )?',H='(?:one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve)';
+const rx=(s,f='i')=>new RegExp(s,f);
+const rules=[
+[rx('^[a-z]',''),'Start with a capital letter.'],
+[rx('[^.!?]$',''),'Add a full stop at the end.'],
+[rx('(^|[^.\\w])i(?![.\\w])',''),'Write “I” as a capital letter.'],
+[rx('\\bI '+A+'(?:'+verbS+')\\b'),'With “I”, use the verb without -s (I go, not I goes).'],
+[rx('\\bI(?: am|[’\']m) '+A+'(?:'+base+')\\b'),'Don’t use “am” before another simple verb (I go, not I am go).'],
+[rx('\\bI '+A+'(?:'+past+')\\b'),'This looks like the past. For a routine, use the present simple.'],
+[rx('\\bI (?:'+base+') (?:always|usually|often|never)\\b'),'Put always, usually, often or never before the verb.'],
+[rx('\\b(?:in|on) (?:\\d{1,2}[:.]\\d\\d|\\d{1,2} ?(?:o[’\']?clock|[ap]\\.?m)|'+H+' o[’\']?clock)'),'Use “at” with a clock time.'],
+[rx('\\b(?:at|on) the (?:morning|afternoon|evening)\\b'),'Say “in the morning / afternoon / evening”.'],
+[rx('\\bI (?:always|usually|often|sometimes|never) am\\b'),'With “am”, put the word after it (I am always, not I always am).'],
+[rx('\\bto home\\b'),'Say “go home”, without “to”.']];
+const check=s=>{s=s.trim();return s?rules.filter(r=>r[0].test(s)).map(r=>r[1]):[]};
+const head=(t,l)=>`<div><h2 id="h" tabindex="-1">${t}</h2><p class="lead">${l}</p></div>`;
+const t=s=>`<mark class="t">${s}</mark>`,f=s=>`<mark class="f">${s}</mark>`,v=s=>`<mark class="v">${s}</mark>`;
+const views=[
+()=>head('Read an example','This is the routine of a nurse who works at night. Read it, then tap each button to see how it is built.')+
+`<div class="row">${[['t','Time words'],['f','How often'],['v','Present simple verbs']].map(b=>`<button class="chip" id="h-${b[0]}" data-h="${b[0]}" aria-pressed="${st.h==b[0]}">${b[1]}</button>`).join('')}</div>
+<p class="box model" data-h="${st.h}" style="display:block">I ${v('am')} a nurse, and I ${v('work')} ${t('at night')}, so my day is different from yours. I ${f('usually')} ${v('get up')} ${t('at three o’clock')}. ${t('First')}, I ${v('have')} a shower and ${v('drink')} a cup of tea. ${t('Then')} I ${v('cook')} lunch for my family. ${t('At seven o’clock')}, I ${v('go')} to the hospital by bus. I ${f('always')} ${v('check')} my patients before midnight. ${t('After that')}, I ${f('often')} ${v('have')} a small meal with my team. ${t('Finally')}, I ${v('go')} home ${t('in the morning')} and ${v('sleep')}. I ${v('am')} ${f('always')} tired, but I ${v('love')} my job.</p>
+<div><h3>The paragraph has three parts</h3><p class="part"><b>Opening</b><span>Who are you? What is your day like?</span></p><p class="part"><b>Middle</b><span>What do you do, and when? Follow the order of the day.</span></p><p class="part"><b>Ending</b><span>How do you feel about your day?</span></p></div>`,
+()=>head('Plan your day','Choose five to seven things you do on a normal day. Then set the time for each one.')+
+`<div class="row">${ideas.map((a,i)=>`<button class="chip" id="i${i}" data-idea="${i}" aria-pressed="${st.acts.some(x=>x.name==a[0])}">${a[0]}</button>`).join('')}</div>
+<form id="own" class="row"><label for="ownt" style="width:100%;font-weight:500">Add your own activity</label><input id="ownt" maxlength="60" placeholder="Start with a verb, for example: feed my cat" style="flex:1 1 200px;width:auto"><button>Add</button></form>
+<div class="box"><h3>My day in order</h3>${st.acts.length?sorted().map(a=>`<div class="plan"><input type="time" id="t${a.id}" data-time="${a.id}" value="${esc(a.t)}" aria-label="Time for ${esc(a.name)}"><span>${esc(a.name)}</span><button data-del="${a.id}" aria-label="Remove ${esc(a.name)}">Remove</button></div>`).join(''):'<p>Your plan is empty. Tap an activity above to start.</p>'}
+<p class="hint">${st.acts.length<5?`You have ${st.acts.length} of 5 activities.`:st.acts.length>7?`You have ${st.acts.length} activities. Keep the most important ones.`:'Good plan. You are ready for the next step.'}</p></div>`,
+()=>head('Practise the language','Six quick questions. You will use all of this in your paragraph.')+
+qs.map((q,i)=>{const c=st.quiz[i],d=c!=null,ok=c==q[2];return`<div class="item q"><h3>${q[0]}</h3><div class="row">${q[1].map((o,j)=>`<button id="q${i}-${j}" data-q="${i}" data-o="${j}" class="${d&&c==j?(ok?'r':'w'):''}" aria-pressed="${c==j}">${o}</button>`).join('')}</div><p aria-live="polite" class="${ok?'good':'bad'}">${d?(ok?'Correct. ':'Not yet. ')+q[3]+(ok?'':' Try again.'):''}</p></div>`}).join(''),
+()=>head('Write your sentences','Write one or two sentences in each box. Tap a word at the bottom to add it to your sentence.')+
+(st.acts.length?'':'<p class="box">You have no activities yet. Go back to Plan and choose some first.</p>')+
+parts().map(p=>{const o=p[0]=='open',e=p[0]=='end';return`<div class="item act"><label for="s-${p[0]}">${p[2]?clock(p[2])+'<br>':''}${esc(p[1])}</label><textarea id="s-${p[0]}" data-s="${p[0]}" lang="en" rows="2" maxlength="600">${esc(st.text[p[0]]||'')}</textarea><p class="hint">${o?'Who are you? Is your day busy, quiet, long or fun? You can start: I am a student, and…':e?'How do you feel about your day? You can start: I like my routine because…':'When? How often? Where, or who with?'}</p><p class="bad" id="e-${p[0]}" aria-live="polite">${check(st.text[p[0]]||'').join(' ')}</p></div>`}).join('')+
+`<p id="wc" class="hint"></p><div class="bank" role="group" aria-label="Useful words">${bank.map(w=>`<button data-w="${w}">${w}</button>`).join('')}</div>`,
+()=>{const p=para(),w=count(p),iss=parts().flatMap(x=>{const s=(st.text[x[0]]||'').trim();const c=check(s);return s?(c.length?[[x[0],s,c.join(' ')]]:[]):[[x[0],x[1],'This sentence is empty.']]});
+const tw=(p.match(/\b(first|then|after that|next|finally|at \S+|in the (morning|afternoon|evening))\b/gi)||[]).length,fr=(p.match(/\b(always|usually|often|sometimes|never)\b/gi)||[]).length;
+const more=[];if(w<GOAL)more.push(`You have ${w} words. Try to write at least ${GOAL}. Add where, who with, or why.`);if(tw<3)more.push('Use at least three time words, such as first, then, or at seven o’clock.');if(fr<2)more.push('Use at least two words that show how often, such as usually or sometimes.');
+return head('Check and finish','Read your paragraph slowly, correct it, then copy it and send it to your teacher.')+
+`<div class="box"><p class="para">${p?esc(p):'Your paragraph will appear here when you write your sentences.'}</p><p class="hint">${w} words</p></div>
+<div class="item"><h3>Look again at these</h3>${iss.map(x=>`<div class="fix"><p>${esc(x[1])}<br><span class="bad">${x[2]}</span></p><button data-fix="${x[0]}">Fix it</button></div>`).join('')}${more.map(m=>`<p>${m}</p>`).join('')}${iss.length||more.length?'':'<p class="good">The page found no common mistakes.</p>'}<p class="hint">This page finds only some common mistakes. Check the rest yourself.</p></div>
+<div><h3>My checklist</h3>${ticks.map((x,i)=>`<label class="tick"><input type="checkbox" id="k${i}" data-k="${i}" ${st.ticks[i]?'checked':''}>${x}</label>`).join('')}</div>
+<div class="item"><label for="nm">Your name</label><input id="nm" maxlength="80" autocomplete="name" value="${esc(st.name)}"></div>
+<div class="row"><button class="main" id="copy" ${p?'':'disabled'}>Copy my paragraph</button><button id="reset">Start again</button></div><p id="msg" aria-live="polite"></p><textarea id="out" readonly hidden rows="8" aria-label="Your paragraph to copy"></textarea>`}];
+const done=i=>[st.step>0,st.acts.length>=5,qs.every((q,k)=>st.quiz[k]==q[2]),parts().every(p=>(st.text[p[0]]||'').trim()),ticks.every((x,k)=>st.ticks[k])][i];
+const wc=()=>{const e=$('wc');if(e)e.textContent=`${count(para())} words so far. Your goal is at least ${GOAL}.`};
+const nav=()=>{$('sky').dataset.s=st.step;$('orb').style.left=10+st.step*20+'%';$('orb').style.top=[128,104,92,112,96][st.step]+'px';
+$('nav').innerHTML=names.map((n,i)=>`<button id="n${i}" data-go="${i}" class="${done(i)?'ok':''}" ${i==st.step?'aria-current="step"':''}><i>${i+1}</i>${n}</button>`).join('')};
+const draw=id=>{$('app').innerHTML=views[st.step]()+`<div class="foot">${st.step?`<button data-go="${st.step-1}">Back</button>`:'<span></span>'}${st.step<4?`<button class="main" data-go="${st.step+1}">Next: ${names[st.step+1]}</button>`:''}</div>`;nav();wc();save();if(id&&$(id))$(id).focus({preventScroll:id!='h'})};
+const go=i=>{st.step=i;draw('h');scrollTo(0,0)};
+const add=(name,time)=>st.acts.push({id:'a'+st.n++,name,t:time});
+const drop=id=>{st.acts=st.acts.filter(a=>a.id!=id);delete st.text[id]};
+let sure=0;
+document.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+if(d.go)go(+d.go);
+else if(d.h){st.h=d.h;draw(b.id)}
+else if(d.idea){const a=ideas[d.idea],x=st.acts.find(y=>y.name==a[0]);
+ if(x&&(st.text[x.id]||'').trim())return $(b.id).closest('main').querySelector('.hint').textContent=`You wrote a sentence for “${x.name}”. Use Remove to delete both.`;
+ x?drop(x.id):add(...a);draw(b.id)}
+else if(d.del){drop(d.del);draw('h')}
+else if(d.q){st.quiz[d.q]=+d.o;draw(b.id)}
+else if(d.w){const x=$(last)||$('s-open'),s=x.selectionStart??x.value.length,l=x.value.slice(0,s),r=x.value.slice(x.selectionEnd??s);const ins=(l&&!/\s$/.test(l)?' ':'')+d.w+(/^\s/.test(r)?'':' ');x.value=l+ins+r;x.focus();x.setSelectionRange(s+ins.length,s+ins.length);x.dispatchEvent(new Event('input',{bubbles:true}))}
+else if(d.fix){go(3);const x=$('s-'+d.fix);x.focus();x.scrollIntoView({block:'center'})}
+else if(b.id=='copy'){const s=(st.name.trim()?st.name.trim()+'\n':'')+'My daily routine\n\n'+para();try{await navigator.clipboard.writeText(s);$('msg').textContent='Copied. Now paste it in your message to your teacher.'}catch(x){const o=$('out');o.hidden=false;o.value=s;o.focus();o.select();$('msg').textContent='Select the text below and copy it.'}}
+else if(b.id=='reset'){if(sure){sure=0;st=blank();go(0)}else{sure=1;b.textContent='Delete all my work?';setTimeout(()=>{sure=0;if($('reset'))$('reset').textContent='Start again'},4000)}}});
+document.addEventListener('pointerdown',e=>{if(e.target.closest('.bank button')&&e.pointerType=='mouse')e.preventDefault()});
+document.addEventListener('focusin',e=>{if(e.target.dataset.s&&e.target.tagName=='TEXTAREA')last=e.target.id});
+document.addEventListener('input',e=>{const x=e.target,d=x.dataset;if(x.tagName=='TEXTAREA'&&d.s){st.text[d.s]=x.value;$('e-'+d.s).textContent='';wc();nav()}else if(x.id=='nm')st.name=x.value;else if(d.k){st.ticks[d.k]=x.checked;nav()}save()});
+document.addEventListener('focusout',e=>{const d=e.target.dataset;if(d?.s&&$('e-'+d.s))$('e-'+d.s).textContent=check(e.target.value).join(' ');if(d?.time){const a=st.acts.find(y=>y.id==d.time);if(a&&e.target.value&&a.t!=e.target.value){a.t=e.target.value;setTimeout(()=>{if(st.step==1){const f=document.activeElement?.id;draw(f)}})}}});
+document.addEventListener('change',e=>{const d=e.target.dataset;if(d.time&&e.target.value){const a=st.acts.find(y=>y.id==d.time);if(a){a.t=e.target.value;save()}}});
+document.addEventListener('submit',e=>{e.preventDefault();const s=$('ownt').value.trim().replace(/^I /i,'');if(s){add(s,'12:00');draw('ownt')}});
+const start=d=>{let s=d?.acts?d:null;if(!s)try{s=JSON.parse(localStorage.getItem(KEY))}catch(e){}if(s?.acts)st={...blank(),...s};draw()};
+const hot=window.claude?.hot;hot?.snapshot?.(()=>st);hot?.ready?hot.ready(start):start(hot?.data);
+}</script></body></html>
